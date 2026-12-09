@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **Canvas Wallpaper**
-Effective date: December 7, 2026
+Effective date: December 9, 2026
 
 This Privacy Policy explains how Canvas Wallpaper ("the app", "we") handles information when you use it. Canvas Wallpaper is a live wallpaper you design yourself, developed by Given Software.
 
@@ -12,6 +12,7 @@ This Privacy Policy explains how Canvas Wallpaper ("the app", "we") handles info
 - Calendar events, the music that is playing and your phone's status are read only on your device, only for the modules you add, and are never stored by us or sent anywhere.
 - The weather module sends the place you choose (rounded coordinates) to Open-Meteo to get the forecast. The app never reads your device's location.
 - The app's own screens (not the wallpaper) show ads from Google AdMob, which collects some data to show and measure ads.
+- Canvas Premium purchases are paid through Google Play; we never see your payment details.
 - We do not sell your personal information.
 
 ## Information stored on your device
@@ -53,9 +54,15 @@ This information is collected and processed by Google under its own policies, on
 
 **Your choices.** You can reset or delete your advertising ID, or opt out of personalised ads, in your device settings (usually *Settings → Google → Ads* or *Settings → Privacy → Ads*). If you are in the European Economic Area, the United Kingdom or Switzerland, the app asks for your consent before personalised ads are shown, and you can change your choice at any time in the app (*Settings → Ad privacy choices*).
 
+## Purchases and ratings
+
+Canvas Premium (a monthly subscription or a one-time lifetime purchase) is sold through Google Play Billing. Google Play handles the payment and your payment details; the app only receives the status of your purchase (which product, whether it is active, and a purchase token) so it can turn Premium on and remove the ads. This status is kept on your device. Purchases are governed by the [Google Play Terms of Service](https://play.google.com/about/play-terms/) and the [Google Privacy Policy](https://policies.google.com/privacy). You can manage or cancel a subscription at any time in Google Play.
+
+Now and then the app may show Google Play's own rating window. Your rating and review go to Google Play; the app is not told what you rated.
+
 ## How information is shared
 
-We do not sell or rent your personal information. Information is shared only with the service providers described above (Google AdMob and Open-Meteo), for the purposes described in this policy, or when required by law.
+We do not sell or rent your personal information. Information is shared only with the service providers described above (Google AdMob, Google Play and Open-Meteo), for the purposes described in this policy, or when required by law.
 
 ## Data retention and deletion
 
